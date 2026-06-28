@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+google-generativeai
+bandit
+pydantic
+
+# 0   = No issues
+# 1-39  = Low Risk
+# 40-69 = Medium Risk
+# 70-100 = High Risk

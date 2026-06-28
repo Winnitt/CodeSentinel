@@ -1,0 +1,33 @@
+.navbar{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:15px 30px;
+
+background:#1f2937;
+
+color:white;
+
+}
+
+.navbar-right{
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+}
+
+.navbar button{
+
+padding:8px 15px;
+
+cursor:pointer;
+
+}

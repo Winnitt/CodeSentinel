@@ -1,0 +1,27 @@
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:20px;
+}
+
+.success{
+    color:green;
+    text-align:center;
+    margin:10px 0;
+}
+
+.error{
+    color:red;
+    text-align:center;
+    margin:10px 0;
+}
+
+.login-link{
+    text-align:center;
+    margin-top:15px;
+}
+
+button:disabled{
+    opacity:.6;
+    cursor:not-allowed;
+}
